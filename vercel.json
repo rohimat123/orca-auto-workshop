@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/discord/interactions", "destination": "/api/discord/interactions" },
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/auth/discord/callback", "destination": "/api/index" },
+    { "source": "/auth/discord/callback/", "destination": "/api/index" }
+  ]
+}
