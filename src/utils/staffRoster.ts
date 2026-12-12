@@ -149,14 +149,14 @@ export const DEFAULT_STAFF_MEMBERS: StaffMember[] = [
   },
   {
     id: 'staff-ara-viara',
-    name: 'Kenzo Shimizu',
+    name: 'Calvin Morch',
     role: 'Mechanic',
     photoUrl: '/src/assets/images/staff_kenzo_shimizu_1796706455146.jpg',
     status: 'off-duty',
   },
   {
     id: 'staff-jett-montreve',
-    name: 'Nathaniel McKenzie',
+    name: 'Rosta Dominic',
     role: 'Mechanic',
     photoUrl: '/src/assets/images/staff_jett_montreve_1795571872151.jpg',
     status: 'off-duty',
@@ -179,7 +179,7 @@ export const DEFAULT_STAFF_MEMBERS: StaffMember[] = [
   },
   {
     id: 'staff-dominico-campbell',
-    name: 'Dyren Edgarez',
+    name: 'Kagami Akiyama',
     role: 'Mechanic',
     photoUrl: '/src/assets/images/staff_dominico_campbell_1795571872198.jpg',
     status: 'off-duty',
