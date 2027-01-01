@@ -144,14 +144,14 @@ export const DEFAULT_STAFF_MEMBERS: StaffMember[] = [
     id: 'staff-matheo-jackson',
     name: 'Matheo Jackson',
     role: 'Owner Workshop',
-    photoUrl: '/src/assets/images/staff_marcus_reid_1795571872234.jpg',
+    photoUrl: '/src/assets/images/Matheo.jpg',
     status: 'off-duty',
   },
   {
     id: 'staff-ara-viara',
-    name: 'Calvin Morch',
-    role: 'Mechanic',
-    photoUrl: '/src/assets/images/staff_kenzo_shimizu_1796706455146.jpg',
+    name: 'Ara Viara',
+    role: 'Manager',
+    photoUrl: '/src/assets/images/AraViara.jpg',
     status: 'off-duty',
   },
   {
@@ -163,7 +163,7 @@ export const DEFAULT_STAFF_MEMBERS: StaffMember[] = [
   },
   {
     id: 'staff-anthony-prudencio',
-    name: 'Anthony Prudencio',
+    name: 'Jalesveva Jibriesus',
     role: 'Mechanic',
     photoUrl: '/src/assets/images/staff_anthony_prudencio_1795571871149.jpg',
     status: 'off-duty',
@@ -171,7 +171,7 @@ export const DEFAULT_STAFF_MEMBERS: StaffMember[] = [
   },
   {
     id: 'staff-jeevaa-pritchard',
-    name: 'Jeevaa Pritchard',
+    name: 'Calvin Morch',
     role: 'Mechanic',
     photoUrl: '/src/assets/images/staff_gallagher_oakley_1795571872609.jpg',
     status: 'off-duty',
